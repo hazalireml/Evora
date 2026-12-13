@@ -1,0 +1,208 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5FAFA"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingStart="20dp"
+        android:paddingEnd="20dp"
+        android:paddingTop="12dp"
+        android:paddingBottom="28dp">
+
+        <!-- ÜST MENÜ -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <ImageButton
+                android:id="@+id/btnGeri"
+                android:layout_width="44dp"
+                android:layout_height="44dp"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:contentDescription="Geri"
+                android:src="@drawable/ic_arrow_back"
+                android:padding="10dp"
+                app:tint="#063B5C" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="10dp"
+                android:text="evora."
+                android:textColor="#063B5C"
+                android:textSize="27sp"
+                android:textStyle="bold" />
+
+        </LinearLayout>
+
+        <!-- BAŞLIK -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="22dp"
+            android:text="Ev Teslim Tutanağı"
+            android:textColor="#063B5C"
+            android:textSize="26sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="7dp"
+            android:text="Evin mevcut durumunu fotoğraflarla kayıt altına al."
+            android:textColor="#71858B"
+            android:textSize="14sp" />
+
+        <!-- EV SEÇİMİ -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="22dp"
+            android:text="Hangi ev için tutanak oluşturuyorsun?"
+            android:textColor="#063B5C"
+            android:textSize="15sp"
+            android:textStyle="bold" />
+
+        <Spinner
+            android:id="@+id/spEvSec"
+            android:layout_width="match_parent"
+            android:layout_height="54dp"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/evora_input_bg"
+            android:paddingStart="12dp"
+            android:paddingEnd="12dp" />
+
+        <!-- TUTANAK TÜRÜ -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:text="Tutanak Türü"
+            android:textColor="#063B5C"
+            android:textSize="15sp"
+            android:textStyle="bold" />
+
+        <RadioGroup
+            android:id="@+id/rgTutanakTuru"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:orientation="vertical">
+
+            <RadioButton
+                android:id="@+id/rbGiris"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:checked="true"
+                android:text="Eve Giriş Tutanağı"
+                android:textColor="#063B5C" />
+
+            <RadioButton
+                android:id="@+id/rbCikis"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Evden Çıkış Tutanağı"
+                android:textColor="#063B5C" />
+
+        </RadioGroup>
+
+        <!-- FOTOĞRAF ALANI -->
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="220dp"
+            android:layout_marginTop="24dp"
+            app:cardBackgroundColor="#D8F1EE"
+            app:cardCornerRadius="20dp"
+            app:cardElevation="1dp"
+            app:strokeColor="#D8EAE8"
+            app:strokeWidth="1dp">
+
+            <ImageView
+                android:id="@+id/imgTutanak"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:background="#D8F1EE"
+                android:scaleType="centerCrop"
+                android:contentDescription="Seçilen ev fotoğrafı"
+                android:src="@android:drawable/ic_menu_camera" />
+
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- FOTOĞRAF SEÇ -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnFotografSec"
+            android:layout_width="match_parent"
+            android:layout_height="54dp"
+            android:layout_marginTop="13dp"
+            android:text="Galeriden Fotoğraf Seç"
+            android:textAllCaps="false"
+            android:textColor="#FFFFFF"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            app:backgroundTint="#087E9B"
+            app:cornerRadius="16dp" />
+
+        <!-- AÇIKLAMA BAŞLIĞI -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="25dp"
+            android:text="Fotoğraf Açıklaması"
+            android:textColor="#063B5C"
+            android:textSize="15sp"
+            android:textStyle="bold" />
+
+        <!-- AÇIKLAMA ALANI -->
+        <EditText
+            android:id="@+id/etAciklama"
+            android:layout_width="match_parent"
+            android:layout_height="120dp"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/evora_input_bg"
+            android:gravity="top"
+            android:hint="Örn. Salon duvarında önceden bulunan çatlak..."
+            android:inputType="textMultiLine|textCapSentences"
+            android:padding="14dp"
+            android:textColor="#063B5C"
+            android:textColorHint="#91A5AA"
+            android:textSize="14sp" />
+
+        <!-- TUTANAĞI KAYDET -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnTutanakKaydet"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginTop="22dp"
+            android:text="Tutanağı Kaydet"
+            android:textAllCaps="false"
+            android:textColor="#FFFFFF"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            app:backgroundTint="#087E9B"
+            app:cornerRadius="17dp" />
+
+        <!-- KAYITLI TUTANAKLAR -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnTutanakGecmisi"
+            android:layout_width="match_parent"
+            android:layout_height="54dp"
+            android:layout_marginTop="12dp"
+            android:text="Kayıtlı Tutanaklarım"
+            android:textAllCaps="false"
+            android:textColor="#FFFFFF"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            app:backgroundTint="#063B5C"
+            app:cornerRadius="17dp" />
+
+    </LinearLayout>
+</ScrollView>

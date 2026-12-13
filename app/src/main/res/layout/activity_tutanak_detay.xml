@@ -1,0 +1,192 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5FAFA"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingStart="20dp"
+        android:paddingEnd="20dp"
+        android:paddingTop="34dp"
+        android:paddingBottom="28dp">
+
+        <!-- ÜST MENÜ -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="54dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <ImageButton
+                android:id="@+id/btnDetayGeri"
+                android:layout_width="44dp"
+                android:layout_height="44dp"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:contentDescription="Geri"
+                android:src="@drawable/ic_arrow_back"
+                android:padding="10dp"
+                app:tint="#063B5C" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="10dp"
+                android:text="evora."
+                android:textColor="#063B5C"
+                android:textSize="28sp"
+                android:fontFamily="sans-serif"
+                android:textStyle="bold" />
+
+        </LinearLayout>
+
+        <!-- SAYFA BAŞLIĞI -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="28dp"
+            android:text="Tutanak Detayı"
+            android:textColor="#063B5C"
+            android:textSize="27sp"
+            android:fontFamily="sans-serif"
+            android:textStyle="bold" />
+
+        <!-- TUTANAK TÜRÜ -->
+        <TextView
+            android:id="@+id/tvDetayTur"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:background="#DDF4F0"
+            android:paddingStart="14dp"
+            android:paddingEnd="14dp"
+            android:paddingTop="9dp"
+            android:paddingBottom="9dp"
+            android:text="Eve Giriş Tutanağı"
+            android:textColor="#087E9B"
+            android:textSize="14sp"
+            android:fontFamily="sans-serif"
+            android:textStyle="bold" />
+
+        <!-- ANA KART -->
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="22dp"
+            app:cardBackgroundColor="#FFFFFF"
+            app:cardCornerRadius="20dp"
+            app:cardElevation="2dp"
+            app:strokeColor="#DDEAE8"
+            app:strokeWidth="1dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="18dp">
+
+                <!-- FOTOĞRAF BAŞLIĞI -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Tutanak fotoğrafı"
+                    android:textColor="#71858B"
+                    android:textSize="14sp"
+                    android:fontFamily="sans-serif"
+                    android:textStyle="bold" />
+
+                <!-- FOTOĞRAF -->
+                <ImageView
+                    android:id="@+id/imgDetayFotograf"
+                    android:layout_width="match_parent"
+                    android:layout_height="300dp"
+                    android:layout_marginTop="14dp"
+                    android:background="#F5FAFA"
+                    android:scaleType="fitCenter"
+                    android:contentDescription="Tutanak fotoğrafı" />
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:layout_marginTop="22dp"
+                    android:background="#E5EFED" />
+
+                <!-- AÇIKLAMA -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="20dp"
+                    android:text="Açıklama"
+                    android:textColor="#71858B"
+                    android:textSize="14sp"
+                    android:fontFamily="sans-serif"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/tvDetayAciklama"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="9dp"
+                    android:textColor="#063B5C"
+                    android:textSize="18sp"
+                    android:fontFamily="sans-serif"
+                    android:textStyle="bold"
+                    android:lineSpacingExtra="6dp" />
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:layout_marginTop="22dp"
+                    android:background="#E5EFED" />
+
+                <!-- KAYIT BİLGİLERİ -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="20dp"
+                    android:text="Kayıt bilgileri"
+                    android:textColor="#71858B"
+                    android:textSize="14sp"
+                    android:fontFamily="sans-serif"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/tvDetayEv"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="13dp"
+                    android:textColor="#063B5C"
+                    android:textSize="15sp"
+                    android:fontFamily="sans-serif"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/tvDetayTarih"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:textColor="#71858B"
+                    android:textSize="15sp"
+                    android:fontFamily="sans-serif" />
+
+            </LinearLayout>
+
+        </com.google.android.material.card.MaterialCardView>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:gravity="center"
+            android:text="Evora • Yaşam alanının dijital kayıt defteri"
+            android:textColor="#91A5A5"
+            android:textSize="12sp"
+            android:fontFamily="sans-serif" />
+
+    </LinearLayout>
+
+</ScrollView>

@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/evora_background"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="22dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Dijital Kira Dosyam"
+            android:textColor="@color/evora_text"
+            android:textSize="25sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/txtEvBilgisi"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Ev bilgileri yükleniyor..."
+            android:textColor="@color/evora_text_secondary"
+            android:textSize="14sp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="28dp"
+            android:text="Ev Sahibi Bilgileri"
+            android:textColor="@color/evora_forest"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/edtEvSahibi"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:layout_marginTop="12dp"
+            android:background="@drawable/evora_input_bg"
+            android:hint="Ev sahibinin adı soyadı"
+            android:inputType="textPersonName"
+            android:padding="14dp" />
+
+        <EditText
+            android:id="@+id/edtEvSahibiTelefon"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:layout_marginTop="12dp"
+            android:background="@drawable/evora_input_bg"
+            android:hint="Telefon numarası"
+            android:inputType="phone"
+            android:padding="14dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="28dp"
+            android:text="Depozito Bilgileri"
+            android:textColor="@color/evora_forest"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/edtDepozito"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:layout_marginTop="12dp"
+            android:background="@drawable/evora_input_bg"
+            android:hint="Depozito tutarı (TL)"
+            android:inputType="numberDecimal"
+            android:padding="14dp" />
+
+        <EditText
+            android:id="@+id/edtDepozitoTarihi"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:layout_marginTop="12dp"
+            android:background="@drawable/evora_input_bg"
+            android:hint="Depozito tarihi (GG.AA.YYYY)"
+            android:inputType="number"
+            android:maxLength="10"
+            android:padding="14dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="28dp"
+            android:text="Kira Sözleşmesi"
+            android:textColor="@color/evora_forest"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/txtSozlesmeDurumu"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:text="Henüz sözleşme eklenmedi."
+            android:textColor="@color/evora_text_secondary"
+            android:textSize="14sp" />
+
+        <Button
+            android:id="@+id/btnSozlesmeEkle"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:layout_marginTop="10dp"
+            android:text="Sözleşme Dosyası Ekle" />
+
+        <Button
+            android:id="@+id/btnSozlesmeAc"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:layout_marginTop="10dp"
+            android:text="Eklenen Sözleşmeyi Aç"
+            android:visibility="gone" />
+
+        <Button
+            android:id="@+id/btnKiraDosyasiKaydet"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:layout_marginTop="28dp"
+            android:backgroundTint="@color/evora_forest"
+            android:text="Bilgileri Kaydet"
+            android:textColor="@android:color/white" />
+
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Ana renkler -->
+    <color name="evora_forest">#063B5C</color>
+    <color name="evora_forest_light">#087E9B</color>
+    <color name="evora_sage">#19C6B4</color>
+    <color name="evora_sage_light">#B8F0E9</color>
+
+    <!-- Arka planlar -->
+    <color name="evora_background">#F5FAFA</color>
+    <color name="evora_surface">#FFFFFF</color>
+    <color name="evora_surface_warm">#EDF7F7</color>
+    <color name="evora_beige">#DCEFF0</color>
+
+    <!-- Metinler -->
+    <color name="evora_text">#163344</color>
+    <color name="evora_text_secondary">#607985</color>
+    <color name="evora_text_light">#FFFFFF</color>
+
+    <!-- Durum renkleri -->
+    <color name="evora_success">#087E9B</color>
+    <color name="evora_success_background">#DDF6F1</color>
+    <color name="evora_warning">#D99B16</color>
+    <color name="evora_warning_background">#FFF3D6</color>
+    <color name="evora_error">#FF6B6B</color>
+
+    <!-- Çizgiler ve gölgeler -->
+    <color name="evora_divider">#DCE8EB</color>
+    <color name="evora_outline">#C8D9DE</color>
+
+    <!-- Genel -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+</resources>
